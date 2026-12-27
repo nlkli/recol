@@ -10,7 +10,7 @@
 
 Designed for a consistent color experience across your development environment.
 
-- **888+ built-in color schemes** from [iTerm2-Color-Schemes](https://github.com/mbadolato/iTerm2-Color-Schemes) - embedded directly into the binary, carefully curated, color-normalized, and optimized for consistent appearance across supported tools.
+- **1300+ built-in color schemes** from [iTerm2-Color-Schemes](https://github.com/mbadolato/iTerm2-Color-Schemes) - embedded directly into the binary, carefully curated, color-normalized, and optimized for consistent appearance across supported tools.
 - **7 built-in targets:** [Ghostty](https://ghostty.org), [Kitty](https://sw.kovidgoyal.net/kitty/), [Alacritty](https://alacritty.org), [WezTerm](https://wezterm.org), [Neovim](https://neovim.io), [Vim](https://www.vim.org) and [Pi](https://github.com/earendil-works/pi)
 - **Interactive browser with live previews**
 - **Color adjustments with brightness, contrast, saturation, hue, and more**
@@ -122,6 +122,7 @@ Adjust theme colors with `--adjust "group.adjustment=value,..."`. Supports brigh
 
 ```sh
 recol --adjust help
+recol -a bb.b=-100   # turns the current theme background completely black
 ```
 
 In interactive mode you can change adjustments live and see the preview update instantly.
